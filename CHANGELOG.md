@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [X.X.X] - Unreleased
 
+## [6.1.0] - 2026-12-09
+
 ### Added
 - `governance.getDataClassificationSettings` to get the data classification settings for a plan, by `planId` or by `assetType` and `assetId`.
 - TypeScript types `DataClassificationSettings`, `DataClassificationLabel`, `DataClassificationDowngradeApprovalSettings`, `DataClassificationApproverEntry`, `DataClassificationLabelApproverEntry` and `GetDataClassificationSettingsOptions`, and the `DataClassificationDowngradeApprovalMode` and `DataClassificationApproverType` enums.
